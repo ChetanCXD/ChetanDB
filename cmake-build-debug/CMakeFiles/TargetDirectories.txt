@@ -1,0 +1,3 @@
+C:/Users/Chetan School/CLionProjects/Vector Database/cmake-build-debug/CMakeFiles/Vector_Database.dir
+C:/Users/Chetan School/CLionProjects/Vector Database/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Chetan School/CLionProjects/Vector Database/cmake-build-debug/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/Users/Chetan School/CLionProjects/Vector Database/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles\\Vector_Database.dir\\vector_processing\\cosine_similarity.c.obj -c \"C:\\Users\\Chetan School\\CLionProjects\\Vector Database\\vector_processing\\cosine_similarity.c\"",
+  "file": "C:/Users/Chetan School/CLionProjects/Vector Database/vector_processing/cosine_similarity.c",
+  "output": "C:/Users/Chetan School/CLionProjects/Vector Database/cmake-build-debug/CMakeFiles/Vector_Database.dir/vector_processing/cosine_similarity.c.obj"
+},
+{
+  "directory": "C:/Users/Chetan School/CLionProjects/Vector Database/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles\\Vector_Database.dir\\wikipedia_processing\\process_titles.c.obj -c \"C:\\Users\\Chetan School\\CLionProjects\\Vector Database\\wikipedia_processing\\process_titles.c\"",
+  "file": "C:/Users/Chetan School/CLionProjects/Vector Database/wikipedia_processing/process_titles.c",
+  "output": "C:/Users/Chetan School/CLionProjects/Vector Database/cmake-build-debug/CMakeFiles/Vector_Database.dir/wikipedia_processing/process_titles.c.obj"
+},
+{
+  "directory": "C:/Users/Chetan School/CLionProjects/Vector Database/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles\\Vector_Database.dir\\vector_processing\\nsw.c.obj -c \"C:\\Users\\Chetan School\\CLionProjects\\Vector Database\\vector_processing\\nsw.c\"",
+  "file": "C:/Users/Chetan School/CLionProjects/Vector Database/vector_processing/nsw.c",
+  "output": "C:/Users/Chetan School/CLionProjects/Vector Database/cmake-build-debug/CMakeFiles/Vector_Database.dir/vector_processing/nsw.c.obj"
+},
+{
+  "directory": "C:/Users/Chetan School/CLionProjects/Vector Database/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles\\Vector_Database.dir\\main.c.obj -c \"C:\\Users\\Chetan School\\CLionProjects\\Vector Database\\main.c\"",
+  "file": "C:/Users/Chetan School/CLionProjects/Vector Database/main.c",
+  "output": "C:/Users/Chetan School/CLionProjects/Vector Database/cmake-build-debug/CMakeFiles/Vector_Database.dir/main.c.obj"
+}
+]
